@@ -1,22 +1,22 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # Branding and forking
 
 **TD SYNNEX | Cloud Enablement Services**
 
-The workshop uses TD SYNNEX text branding in the README, learner modules, instructor guide, guide scripts and sample HTML/API pages. No official logo artwork or unprovided brand colors have been invented. Apply the team's approved logo/assets when supplied.
+The workshop uses TD SYNNEX text branding in the README, learner modules, instructor guide, scripts and sample HTML/API pages. Apply the team's approved logo/assets when supplied.
 
 ## Stable technical names
 
 Keep `OnPrem-Web`, `OnPrem-SQL`, `OnPrem-Linux-Web`, `OnPrem-Linux-App`, `MigrateAppl`, `intSwitch`, `ContosoApp`, `Customers`, `Orders`, `/api/health`, and `contoso-app.service` stable unless changing deployment, validation and documentation together. These are technical identifiers or fictional sample names, not the workshop's public brand.
 
-Set workshop resource names through the documented parameters; the lab scripts no longer default to an individual's `nazli-*` groups. If changing the `Workshop=TD-SYNNEX-CES-HyperV` tag, change creation, cleanup guards, tests and documentation together.
+Set workshop resource names through the documented parameters. If changing the `Workshop=TD-SYNNEX-CES-HyperV` tag, change creation, cleanup guards, tests and documentation together.
 
 ## Repository ownership and release
 
-The workshop fork is [j33pguy/azure-migrate-workshop](https://github.com/j33pguy/azure-migrate-workshop), owned in Russ's personal GitHub account for now. A later transfer to the enterprise account is planned; its destination has not been selected. The fork retains the history of [Pamir/azure-migrate-workshop](https://github.com/Pamir/azure-migrate-workshop) and the original [MIT license](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/LICENSE).
+The workshop fork is [j33pguy/azure-migrate-workshop](https://github.com/j33pguy/azure-migrate-workshop), owned in Russ's personal GitHub account for now. A later transfer to the enterprise account is planned; its destination has not been selected. The fork retains the history of [Pamir/azure-migrate-workshop](https://github.com/Pamir/azure-migrate-workshop) and the original [MIT license](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/LICENSE).
 
-The refresh was merged into [`main`](https://github.com/j33pguy/azure-migrate-workshop/tree/main) through [PR #1](https://github.com/j33pguy/azure-migrate-workshop/pull/1) on September 8, 2026. The Quick Start now selects `main` for rehearsal and records its exact commit. Merging the engineering changes does not complete the live validation required for partner delivery.
+Use [`main`](https://github.com/j33pguy/azure-migrate-workshop/tree/main) for rehearsal and record its exact commit. Partner delivery requires a revision that has passed the live instructor checklist.
 
 Before releasing a course version:
 
@@ -29,8 +29,8 @@ Cloud Enablement Services is the maintaining team. The support contact and offic
 
 ## Attribution
 
-Keep [LICENSE](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/LICENSE) and [NOTICE](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/NOTICE.md) with any exported ZIP or published website. The existing license credits Pamir Erdem. The user reports that the material originated with Microsoft, but the supplied Git repository does not identify that original project. Record the original URL, license and notices once established; do not delete or invent copyright notices to make a rebrand look original.
+Keep [LICENSE](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/LICENSE) and [NOTICE](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/NOTICE.md) with any exported ZIP or published website. The existing license credits Pamir Erdem. The user reports that the material originated with Microsoft, but the supplied Git repository does not identify that original project. Record the original URL, license and notices once established; do not delete or invent copyright notices to make a rebrand look original.
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/docs/Branding-and-Forking.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Branding-and-Forking.md) · Source revision `73b2aa9`

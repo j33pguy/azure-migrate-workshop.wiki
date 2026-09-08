@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # Workshop cleanup
 
@@ -16,7 +16,7 @@ Get-AzResource -ResourceGroupName $sourceRg | Select-Object Name,ResourceType,Re
 Get-AzResource -ResourceGroupName $targetRg | Select-Object Name,ResourceType,ResourceId
 ```
 
-The cleanup script only accepts exact group names tagged `Workshop=TD-SYNNEX-CES-HyperV`. Wildcards such as `rg-ces-*`, resource IDs and names containing whitespace are rejected before any group lookup. An old lab created by the original scripts lacks this tag. Inspect its entire inventory and use an explicit manual cleanup decision; do not blindly tag an existing group just to bypass the guard.
+The cleanup script only accepts exact group names tagged `Workshop=TD-SYNNEX-CES-HyperV`. Wildcards such as `rg-ces-*`, resource IDs and names containing whitespace are rejected before any group lookup. For an untagged group, inspect its entire inventory and make an explicit manual cleanup decision; do not blindly tag an existing group just to bypass the guard.
 
 ## 2. Remove service-managed state first
 
@@ -50,4 +50,4 @@ Confirm both groups are absent and inspect any separately recorded resource grou
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/docs/Cleanup.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Cleanup.md) · Source revision `73b2aa9`

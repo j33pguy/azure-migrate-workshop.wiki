@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # Module 4 · Azure Migrate and Azure Site Recovery
 
@@ -38,4 +38,4 @@ Do not register the workshop's actively migrating source VMs for simultaneous Si
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/docs/Module-4-ASR-Comparison.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Module-4-ASR-Comparison.md) · Source revision `73b2aa9`

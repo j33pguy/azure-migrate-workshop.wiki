@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 **TD SYNNEX · Cloud Enablement Services**
 
@@ -23,6 +23,5 @@
 **Help and maintenance**
 
 - [Troubleshooting](https://github.com/j33pguy/azure-migrate-workshop/wiki/Troubleshooting)
-- [Release validation](https://github.com/j33pguy/azure-migrate-workshop/wiki/Release-Validation)
 - [Branding and ownership](https://github.com/j33pguy/azure-migrate-workshop/wiki/Branding-and-Forking)
 - [Repository and wiki maintenance](https://github.com/j33pguy/azure-migrate-workshop/wiki/Repository-Maintenance)

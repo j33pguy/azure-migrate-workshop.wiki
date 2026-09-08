@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # Module 2 · Hyper-V replication and test migration
 
@@ -30,7 +30,7 @@ From the host, confirm each workload is running and Module 0's endpoint tests st
 
 Do not alter a source network during active cutover without recording the change. A DHCP reservation on HyperVHost is not an Azure static-IP assignment.
 
-Before enabling replication, copy the single, self-contained [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/scripts/Test-LabSqlData.ps1) from the reviewed checkout to `C:\LabTools\Test-LabSqlData.ps1` **inside OnPrem-SQL**. Stop edits to the sample database and run this in Windows PowerShell as the guest administrator:
+Before enabling replication, copy the single, self-contained [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/scripts/Test-LabSqlData.ps1) from the reviewed checkout to `C:\LabTools\Test-LabSqlData.ps1` **inside OnPrem-SQL**. Stop edits to the sample database and run this in Windows PowerShell as the guest administrator:
 
 ```powershell
 C:\LabTools\Test-LabSqlData.ps1 -Capture -BaselinePath C:\LabEvidence\source-pretest.baseline.json
@@ -58,7 +58,7 @@ Select the four workload names and review every target setting:
 
 Start replication and monitor the job. Initial replication must finish before test migration; delta replication continues afterwards. A job being accepted is not proof that replication is healthy. Record healthy status, replication lag/last synchronization and any warnings per VM. The portal may label the stages **Preparation**, **Testing**, and **Completion**, or use the classic **Replicating machines** view.
 
-If initial replication fails, inspect the **host provider** and its Azure URL access, cache storage settings, source disks, quotas and service errors. A Linux guest's inability to reach a hypothetical process server on port 9443 is not the troubleshooting path for this Hyper-V lab.
+If initial replication fails, inspect the **host provider** and its Azure URL access, cache storage settings, source disks, quotas and per-VM service errors.
 
 ## 4. Run isolated test migrations
 
@@ -116,4 +116,4 @@ After recording results, use the project's **Clean up test migration** operation
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/docs/Module-2-Agentless-Migration.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Module-2-HyperV-Migration.md) · Source revision `73b2aa9`

@@ -1,21 +1,21 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # Module 3 · Cutover and stateful validation
 
 **TD SYNNEX | Cloud Enablement Services**
 
-Plan and execute the final migration of all four VMs. SQL's data requires stronger validation; it uses the same Hyper-V host provider as the web and Node workloads. This exercise replaces the previous guest-agent module.
+Plan and execute the final migration of all four VMs. SQL's data requires stronger validation; it uses the same Hyper-V host provider as the web and Node workloads.
 
 ## 1. Capture the source baseline
 
-Stop all writers to the sample database first, including learner edits, and leave them stopped through planned cutover. Inside the SQL source VM, use Windows PowerShell as the guest administrator. The [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/scripts/Test-LabSqlData.ps1) should already be at `C:\LabTools\Test-LabSqlData.ps1` from Module 2; copy it from the reviewed checkout if needed.
+Stop all writers to the sample database first, including learner edits, and leave them stopped through planned cutover. Inside the SQL source VM, use Windows PowerShell as the guest administrator. The [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/scripts/Test-LabSqlData.ps1) should already be at `C:\LabTools\Test-LabSqlData.ps1` from Module 2; copy it from the reviewed checkout if needed.
 
 ```powershell
 C:\LabTools\Test-LabSqlData.ps1 -Capture -BaselinePath C:\LabEvidence\source-precutover.baseline.json
 Get-FileHash C:\LabEvidence\source-precutover.baseline.json -Algorithm SHA256
 ```
 
-A fresh deployment contains five Customers and five Orders. The helper checks database integrity and records all defined columns of both sample tables, including timestamp columns omitted by the old manual query. It reads the two tables within one transaction and preserves nulls and decimal precision. It validates this sample data only; it is not a schema comparison or a database backup.
+A fresh deployment contains five Customers and five Orders. The helper checks database integrity and records all defined columns of both sample tables, including timestamps. It reads the two tables within one transaction and preserves nulls and decimal precision. It validates this sample data only; it is not a schema comparison or a database backup.
 
 Retain an independent copy of this file and its SHA256 outside the source VM and Git. The copy on the OS disk travels with the final migration. Use the **precutover** file for final acceptance, even if the pretest baseline from Module 2 still exists. Existing files cannot be overwritten; if you deliberately capture again, use a new filename and record which file is authoritative.
 
@@ -98,4 +98,4 @@ For the lab, stop at the first failed data comparison and preserve both disks fo
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/docs/Module-3-Stateful-Migration.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Module-3-Stateful-Migration.md) · Source revision `73b2aa9`

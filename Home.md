@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # TD SYNNEX | Azure Migrate Hyper-V Workshop
 
@@ -6,7 +6,7 @@
 
 Discover, assess, test and migrate four Hyper-V workloads to Azure, validate the applications and SQL data, and account for all resources at the end. This course uses Hyper-V throughout. The discovery appliance assesses the environment; the replication provider installed on the Hyper-V host moves the VM data.
 
-**Delivery status:** the engineering refresh and rehearsal launcher are merged. Automated code checks pass, but a successful live Azure/Hyper-V rehearsal has not yet been recorded. Use the [instructor release checklist](https://github.com/j33pguy/azure-migrate-workshop/wiki/Instructor-Guide) before partner delivery and keep every participant on the same validated revision.
+**Delivery status:** awaiting live Azure/Hyper-V rehearsal. Check the [automated validation results](https://github.com/j33pguy/azure-migrate-workshop/actions/workflows/validate.yml) for your revision, complete the [instructor release checklist](https://github.com/j33pguy/azure-migrate-workshop/wiki/Instructor-Guide) before partner delivery, and keep every participant on the same validated revision.
 
 ## Choose your starting point
 
@@ -41,8 +41,8 @@ Deployment creates billable resources. Provision before class, measure actual di
 
 These wiki pages are published from versioned repository sources. Their footers identify the source revision; local copies remain with the scripts so rehearsals and downloaded packages work without fetching mutable wiki content. Follow the [maintenance guide](https://github.com/j33pguy/azure-migrate-workshop/wiki/Repository-Maintenance) to update and republish them.
 
-Cloud Enablement Services maintains this personal fork pending a future enterprise transfer. Official logo assets, the support contact and the original Microsoft source attribution still need confirmation. See [branding and ownership](https://github.com/j33pguy/azure-migrate-workshop/wiki/Branding-and-Forking) and [release validation](https://github.com/j33pguy/azure-migrate-workshop/wiki/Release-Validation).
+Cloud Enablement Services maintains this personal fork pending a future enterprise transfer. See [branding and ownership](https://github.com/j33pguy/azure-migrate-workshop/wiki/Branding-and-Forking) for release and attribution requirements.
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/wiki/Home.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/wiki/Home.md) · Source revision `73b2aa9`

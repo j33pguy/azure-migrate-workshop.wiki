@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@f6a26e1bdb1a54f65116452283c6cbbb46153605; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
 
 # Module 5 · Post-migration operations
 
@@ -80,7 +80,7 @@ For an interactive private connection, configure an appropriate Bastion option a
 
 For traffic analysis, use **virtual network flow logs**. New NSG flow logs cannot be created after June 30, 2025. [Flow-log transition](https://learn.microsoft.com/azure/network-watcher/network-watcher-nsg-flow-logging-overview), [VNet flow logs](https://learn.microsoft.com/azure/network-watcher/vnet-flow-logs-overview)
 
-Inspect Defender for Cloud recommendations. Enabling a paid Defender for Servers plan at subscription scope affects other resources too. The former script enabled it automatically; this version does not. Plan/feature prerequisites and pricing must be reviewed for the chosen scope. [Defender for Servers overview](https://learn.microsoft.com/azure/defender-for-cloud/defender-for-servers-overview)
+Inspect Defender for Cloud recommendations. Enabling a paid Defender for Servers plan at subscription scope affects other resources too. Review plan/feature prerequisites and pricing for the chosen scope before enabling a plan. [Defender for Servers overview](https://learn.microsoft.com/azure/defender-for-cloud/defender-for-servers-overview)
 
 ## 5. Costs, patching and handover
 
@@ -94,4 +94,4 @@ Record the owners, resource IDs, new private IPs, monitoring evidence, backups/r
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/f6a26e1bdb1a54f65116452283c6cbbb46153605/docs/Module-5-Post-Migration.md) · Source revision `f6a26e1`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Module-5-Post-Migration.md) · Source revision `73b2aa9`
