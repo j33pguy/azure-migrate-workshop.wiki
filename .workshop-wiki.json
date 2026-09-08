@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "repository": "j33pguy/azure-migrate-workshop",
+  "source_commit": "f6a26e1bdb1a54f65116452283c6cbbb46153605",
+  "pages": {
+    "Architecture.md": "206d5b3a4dd38816aa399f6f8aeeb869a9ca2d489af36dfcae12623dce83c66e",
+    "Automated-Rehearsal.md": "3094c7a1f786f48088b3fd45b447002e2178016b72ce3844c6c8f4443657d5f5",
+    "Branding-and-Forking.md": "b81e837746f61393bd7d72558cdf0057f3fe4973a89749abf0be7d4b0b3ab1c2",
+    "Cleanup.md": "133dfdeb51e872d1f11c699557a63dbd6a5613365adcf95ca375e489aef58b7d",
+    "Home.md": "8084d6228f9c2b26a21d2c754df84be3c307f974f4991b0e181d21a5faf680dd",
+    "Instructor-Guide.md": "f8672d3958d0f7749706fab4d805d31266630302aa6852792b83f5db4a679725",
+    "Module-0-Setup.md": "c0cfe2cc528c39dad0bc4c4508ac1771c1eb7227eed80c5b14dcb807a007a6c1",
+    "Module-1-Discovery.md": "2970bc500d601b5c55bd4581ae6e55536fdd994b5b7f81d4222b24b61c1971ff",
+    "Module-2-HyperV-Migration.md": "27bef6f059d5730699b5b1d31902c83f2adf26983c263a9f08fa0cfec3f13629",
+    "Module-3-Stateful-Migration.md": "5df581e63366f14c065ca9080ecacb13891a67e441356c57951661e1712485d3",
+    "Module-4-ASR-Comparison.md": "f0e19a6bbb3807874a24fd5856aab8f865a534ac79f24f7bb2a128c804bf5c16",
+    "Module-5-Post-Migration.md": "f72db0db0ed4b19b10f27b165bfae9f8b2056efdb9edb8a6471616f092150784",
+    "Release-Validation.md": "8c294164ff22d9c2c7783fa515a70d86fd6fc794e2598f5b55e2c4293359eba4",
+    "Repository-Maintenance.md": "ee28411cbb857dade42085b80e20d7b19c628eaee6e1353bab9660dc38d5e7b0",
+    "Troubleshooting.md": "68649358e9c060a897ab131fbcb6c7d5a1f65dad9e8d39106062f5691eb6325c",
+    "_Footer.md": "c34276fd6570c188afe05ef27a07ed78f69aed537bcb5a3e4d04c10f0a1f6240",
+    "_Sidebar.md": "d6e1210d5f14d37d73921cad73311eaef8ff6adfedee7b9a46822adb702bccad"
+  }
+}
