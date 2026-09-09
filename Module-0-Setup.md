@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7e8cf27cb4625b51417379a6235b26c0f1071592; edit the versioned source. -->
 
 # Module 0 · Setup
 
@@ -31,6 +31,8 @@ Set `VMSize` in `rehearsal.local.json`, or pass `-VMSize` to `deploy-lab.ps1`. T
 Confirm **Nested Virtualization: Supported** in Microsoft's documentation for the selected series and record that source in the instructor environment checkpoint. Hardware/availability metadata checks alone do not establish nested virtualization support or guarantee allocation capacity. See the default [Esv5 specifications](https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/esv5-series) and [nested virtualization setup](https://learn.microsoft.com/virtualization/hyper-v-on-windows/user-guide/nested-virtualization). Reserve quota for four simultaneous test VMs and, later, four migrated VMs separately from the host.
 
 New deployments use publisher `MicrosoftWindowsServer`, offer `windowsserver2022`, with `2022-datacenter-g2` for the host and `2022-datacenter-smalldisk-g2` for the nested Windows base disk. Both images are resolved and checked as Windows x64 Gen2 before any resource group is created. Deployment uses those exact resolved versions and prints them for the rehearsal record. Microsoft directs users from the older `WindowsServer` offer to this replacement. [Windows Server image announcement](https://techcommunity.microsoft.com/blog/azurecompute/breaking-change-for-window-server-2022-image-users-with-net-6/4262423)
+
+Image catalog requests explicitly use Compute API `2025-04-01`, independently of the installed Az.Compute SDK's default. The temporary base disk explicitly selects **Standard** security before creation, which avoids the disk cmdlet's automatic Trusted Launch image lookup and prepares the disk for export to the nested Hyper-V guests. Its configuration is checked before source resources are created. See Microsoft's [image catalog API](https://learn.microsoft.com/rest/api/compute/virtual-machine-images/get?view=rest-compute-2025-04-01) and [Standard disk security example](https://learn.microsoft.com/powershell/module/az.compute/set-azdisksecurityprofile#example-3-set-the-securitytype-to-standard-to-avoid-trustedlaunch-defaulting).
 
 ## 2. Install tools and select the subscription
 
@@ -139,4 +141,4 @@ Record the pass/fail evidence in the [instructor guide](https://github.com/j33pg
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Module-0-Setup.md) · Source revision `7bea641`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/docs/Module-0-Setup.md) · Source revision `7e8cf27`

@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7e8cf27cb4625b51417379a6235b26c0f1071592; edit the versioned source. -->
 
 # Repository and wiki maintenance
 
@@ -61,4 +61,4 @@ For the later enterprise transfer, confirm the destination, update repository/wi
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Repository-Maintenance.md) · Source revision `7bea641`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/docs/Repository-Maintenance.md) · Source revision `7e8cf27`

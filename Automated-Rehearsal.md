@@ -1,10 +1,10 @@
-<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7e8cf27cb4625b51417379a6235b26c0f1071592; edit the versioned source. -->
 
 # Run the workshop rehearsal from one launcher
 
 **TD SYNNEX | Cloud Enablement Services**
 
-On a Windows instructor workstation, double-click [Start-Rehearsal.cmd](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/Start-Rehearsal.cmd). It starts one ordered, resumable rehearsal covering Modules 0-5 and cleanup. The first launch asks for environment settings; later launches use the saved settings and resume the same run.
+On a Windows instructor workstation, double-click [Start-Rehearsal.cmd](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/Start-Rehearsal.cmd). It starts one ordered, resumable rehearsal covering Modules 0-5 and cleanup. The first launch asks for environment settings; later launches use the saved settings and resume the same run.
 
 This is a **guided rehearsal with automated checks**, not a fully unattended migration. Deployment, source-capacity checks, test/final application checks, private network probes, SQL baseline comparisons, source shutdown verification, inventory and guarded resource-group cleanup are scripted. Project/appliance/provider setup, discovery/assessment, migration operations and teaching/operations evidence remain explicit instructor checkpoints. A checkpoint is reported as **Recorded**, never as an automated **Passed** result.
 
@@ -13,9 +13,9 @@ Microsoft documents interactive appliance configuration/sign-in and a Hyper-V ho
 ## First launch
 
 1. Use a complete, reviewed checkout on a persistent Windows workstation with Windows PowerShell 5.1 and the Az modules installed as described in [Module 0](https://github.com/j33pguy/azure-migrate-workshop/wiki/Module-0-Setup). If downloading a ZIP, extract the entire archive first. Open the extracted folder containing `Start-Rehearsal.cmd`, `scripts`, `tests`, `docs` and `rehearsal.example.json`; keep that layout together. Keep this workstation available throughout the rehearsal. Python, bash and Node.js are used by the separate development checks/CI; the launcher does not require them.
-2. Choose two new dedicated resource-group names, the real tenant/subscription IDs, region, current public IPv4 `/32` and a lab administrator name. The launcher saves these settings in `rehearsal.local.json`, which Git ignores. You can instead copy [rehearsal.example.json](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/rehearsal.example.json) to that filename and edit it. Replace both zero GUIDs and the IP placeholder.
+2. Choose two new dedicated resource-group names, the real tenant/subscription IDs, region, current public IPv4 `/32` and a lab administrator name. The launcher saves these settings in `rehearsal.local.json`, which Git ignores. You can instead copy [rehearsal.example.json](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/rehearsal.example.json) to that filename and edit it. Replace both zero GUIDs and the IP placeholder.
 3. Double-click the launcher. If local execution policy or downloaded-file protection blocks it, review the files and use your organization's approved trust/unblock process. The launcher does not bypass execution policy or install dependencies automatically.
-4. Sign in to the configured tenant/subscription when prompted. Automatic preflight checks your selected host size's regional restrictions, CPU/RAM, x64/Gen2/Premium SSD support, host/family vCPU quotas, both Windows images, provider registration and unused group names. Confirm nested virtualization support for that series from Microsoft documentation at the environment checkpoint, along with policy, target/test capacity, licensing, costs, alerts and download access. See [host selection](https://github.com/j33pguy/azure-migrate-workshop/wiki/Module-0-Setup).
+4. Sign in to the configured tenant/subscription when prompted. Automatic preflight checks your selected host size's regional restrictions, CPU/RAM, x64/Gen2/Premium SSD support, host/family vCPU quotas, both Windows images, the temporary guest disk's Standard security configuration, provider registration and unused group names. Confirm nested virtualization support for that series from Microsoft documentation at the environment checkpoint, along with policy, target/test capacity, licensing, costs, alerts and download access. See [host selection](https://github.com/j33pguy/azure-migrate-workshop/wiki/Module-0-Setup).
 5. At the first provisioning stage, review the exact subscription/region/group names and type `PROVISION` to authorize both deployment stages for that invocation. Enter the lab-only password at its hidden prompt. It is passed as a SecureString and is not saved in runner settings, state or reports.
 
 The scripts create billable resources. Resource-provider registration is a separate Module 0 preparation step; the runner checks registration but does not change it. A stopped or paused runner does not deallocate VMs or remove NAT gateways, disks, IPs or backups. Keep the cleanup deadline in the environment record.
@@ -120,4 +120,4 @@ The runner is tested with simulated Azure adapters for order, pause/resume, sepa
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Automated-Rehearsal.md) · Source revision `7bea641`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/docs/Automated-Rehearsal.md) · Source revision `7e8cf27`

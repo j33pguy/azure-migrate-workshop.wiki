@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7e8cf27cb4625b51417379a6235b26c0f1071592; edit the versioned source. -->
 
 # Instructor guide and release rehearsal
 
@@ -50,7 +50,7 @@ Do not put passwords, project registration keys, SAS URLs or identifiable partic
 1. **Live Azure validation:** complete every required rehearsal gate above, including in-VM application checks and final cleanup.
 2. **Nested appliance topology:** this lab uses internal NAT/DHCP; Microsoft's production appliance prerequisites describe an external switch. Record the actual installer/discovery result and describe the topology as a training adaptation.
 3. **Online installers:** the Windows image, Ubuntu `current` image and several package feeds move independently of Git. Validate them shortly before delivery and record the resolved versions. The code validates some signatures/hashes but is not a reproducible offline build.
-4. **Original Microsoft source:** obtain the original source URL and applicable notices to complete the attribution trail described in [NOTICE](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/NOTICE.md).
+4. **Original Microsoft source:** obtain the original source URL and applicable notices to complete the attribution trail described in [NOTICE](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/NOTICE.md).
 5. **Course release:** record the exact rehearsal commit, fix any failures, and repeat affected gates before tagging a version for partner delivery. See [Branding and forking](https://github.com/j33pguy/azure-migrate-workshop/wiki/Branding-and-Forking).
 
 ## Teaching suggestions
@@ -93,4 +93,4 @@ This verifies names and explicitly named parameters against your installed modul
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Instructor-Guide.md) · Source revision `7bea641`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/docs/Instructor-Guide.md) · Source revision `7e8cf27`

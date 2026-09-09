@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7e8cf27cb4625b51417379a6235b26c0f1071592; edit the versioned source. -->
 
 # Module 3 · Cutover and stateful validation
 
@@ -8,7 +8,7 @@ Plan and execute the final migration of all four VMs. SQL's data requires strong
 
 ## 1. Capture the source baseline
 
-Stop all writers to the sample database first, including learner edits, and leave them stopped through planned cutover. Inside the SQL source VM, use Windows PowerShell as the guest administrator. The [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/scripts/Test-LabSqlData.ps1) should already be at `C:\LabTools\Test-LabSqlData.ps1` from Module 2; copy it from the reviewed checkout if needed.
+Stop all writers to the sample database first, including learner edits, and leave them stopped through planned cutover. Inside the SQL source VM, use Windows PowerShell as the guest administrator. The [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/scripts/Test-LabSqlData.ps1) should already be at `C:\LabTools\Test-LabSqlData.ps1` from Module 2; copy it from the reviewed checkout if needed.
 
 ```powershell
 C:\LabTools\Test-LabSqlData.ps1 -Capture -BaselinePath C:\LabEvidence\source-precutover.baseline.json
@@ -98,4 +98,4 @@ For the lab, stop at the first failed data comparison and preserve both disks fo
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Module-3-Stateful-Migration.md) · Source revision `7bea641`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7e8cf27cb4625b51417379a6235b26c0f1071592/docs/Module-3-Stateful-Migration.md) · Source revision `7e8cf27`
