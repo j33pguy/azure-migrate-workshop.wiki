@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
 
 # Module 5 · Post-migration operations
 
@@ -94,4 +94,4 @@ Record the owners, resource IDs, new private IPs, monitoring evidence, backups/r
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Module-5-Post-Migration.md) · Source revision `73b2aa9`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/docs/Module-5-Post-Migration.md) · Source revision `73f2bcf`

@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
 
 **TD SYNNEX · Cloud Enablement Services**
 

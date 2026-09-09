@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
 
 # Module 2 · Hyper-V replication and test migration
 
@@ -30,7 +30,7 @@ From the host, confirm each workload is running and Module 0's endpoint tests st
 
 Do not alter a source network during active cutover without recording the change. A DHCP reservation on HyperVHost is not an Azure static-IP assignment.
 
-Before enabling replication, copy the single, self-contained [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/scripts/Test-LabSqlData.ps1) from the reviewed checkout to `C:\LabTools\Test-LabSqlData.ps1` **inside OnPrem-SQL**. Stop edits to the sample database and run this in Windows PowerShell as the guest administrator:
+Before enabling replication, copy the single, self-contained [SQL data helper](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/scripts/Test-LabSqlData.ps1) from the reviewed checkout to `C:\LabTools\Test-LabSqlData.ps1` **inside OnPrem-SQL**. Stop edits to the sample database and run this in Windows PowerShell as the guest administrator:
 
 ```powershell
 C:\LabTools\Test-LabSqlData.ps1 -Capture -BaselinePath C:\LabEvidence\source-pretest.baseline.json
@@ -116,4 +116,4 @@ After recording results, use the project's **Clean up test migration** operation
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Module-2-HyperV-Migration.md) · Source revision `73b2aa9`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/docs/Module-2-HyperV-Migration.md) · Source revision `73f2bcf`

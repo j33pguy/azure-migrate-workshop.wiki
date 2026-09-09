@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73b2aa9d6606a82036208adfb6dd0fc93ad6be19; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
 
 # Instructor guide and release rehearsal
 
@@ -12,6 +12,7 @@ Use the [rehearsal launcher](https://github.com/j33pguy/azure-migrate-workshop/w
 
 - Obtain the final fork URL, release/commit and reviewed package list. Keep every learner on the same revision.
 - Confirm subscription/tenant permissions, region capacity, host and target/test quota, Standard-security policy, public-IP limits, download access and disk-export permission.
+- Record the selected host size and its Microsoft series documentation confirming nested virtualization support. The scripts check regional availability, CPU/RAM, x64/Gen2/Premium SSD capabilities and quotas; these do not certify nested virtualization or guarantee regional capacity.
 - Check VM/OS/application licensing for the lab images through the team's normal licensing process.
 - Confirm the current instructor public `/32` address and corporate RDP path; prepare private interactive access if needed for VM-agent failures.
 - Use unique source/target group names per learner. The examples use suffix `01`; increment it or allocate unique subscriptions.
@@ -49,7 +50,7 @@ Do not put passwords, project registration keys, SAS URLs or identifiable partic
 1. **Live Azure validation:** complete every required rehearsal gate above, including in-VM application checks and final cleanup.
 2. **Nested appliance topology:** this lab uses internal NAT/DHCP; Microsoft's production appliance prerequisites describe an external switch. Record the actual installer/discovery result and describe the topology as a training adaptation.
 3. **Online installers:** the Windows image, Ubuntu `current` image and several package feeds move independently of Git. Validate them shortly before delivery and record the resolved versions. The code validates some signatures/hashes but is not a reproducible offline build.
-4. **Original Microsoft source:** obtain the original source URL and applicable notices to complete the attribution trail described in [NOTICE](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/NOTICE.md).
+4. **Original Microsoft source:** obtain the original source URL and applicable notices to complete the attribution trail described in [NOTICE](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/NOTICE.md).
 5. **Course release:** record the exact rehearsal commit, fix any failures, and repeat affected gates before tagging a version for partner delivery. See [Branding and forking](https://github.com/j33pguy/azure-migrate-workshop/wiki/Branding-and-Forking).
 
 ## Teaching suggestions
@@ -92,4 +93,4 @@ This verifies names and explicitly named parameters against your installed modul
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73b2aa9d6606a82036208adfb6dd0fc93ad6be19/docs/Instructor-Guide.md) · Source revision `73b2aa9`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/docs/Instructor-Guide.md) · Source revision `73f2bcf`
