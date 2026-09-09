@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
 
 # Module 1 · Discovery and assessment
 
@@ -72,4 +72,4 @@ Optional instructor extension: implement and document a real database-consuming 
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/docs/Module-1-Discovery.md) · Source revision `73f2bcf`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Module-1-Discovery.md) · Source revision `7bea641`

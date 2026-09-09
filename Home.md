@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
 
 # TD SYNNEX | Azure Migrate Hyper-V Workshop
 
@@ -45,4 +45,4 @@ Cloud Enablement Services maintains this personal fork pending a future enterpri
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/wiki/Home.md) · Source revision `73f2bcf`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/wiki/Home.md) · Source revision `7bea641`

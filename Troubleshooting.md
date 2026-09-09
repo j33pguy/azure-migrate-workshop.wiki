@@ -1,4 +1,4 @@
-<!-- Published from j33pguy/azure-migrate-workshop@73f2bcf8384e7010b19492795e1847175ef38845; edit the versioned source. -->
+<!-- Published from j33pguy/azure-migrate-workshop@7bea641992cca712e59c69c1f3754025795e5eeb; edit the versioned source. -->
 
 # Troubleshooting the Hyper-V workshop
 
@@ -10,6 +10,9 @@ Start with the first failed stage. Record the exact repository revision, run ID,
 
 | Symptom | What to inspect | How to continue |
 |---|---|---|
+| `Split-Path` rejects an empty `Path` at startup, line 12 | Whether the launcher computes `$PSScriptRoot` inside parameter defaults | Use the corrected complete checkout: defaults are now built in the script body. For an older checkout, supply **both** absolute `-ConfigPath` and `-RunDirectory` values using the [startup workaround](https://github.com/j33pguy/azure-migrate-workshop/wiki/Automated-Rehearsal#powershell-entry-point). |
+| Settings or results path not found | The exact missing path, current PowerShell folder and supplied path options | First launch needs `-Mode Run -Interactive` or a completed settings file. Explicit relative paths follow the current PowerShell folder; default paths stay with the workshop. The corrected launcher prints both resolved paths. `Status` needs an existing run and its original `-RunDirectory`. |
+| Workshop script or folder missing | Whether the entire archive was extracted and the launcher remains beside `scripts`, `tests`, `docs` and the settings example | Extract or clone the complete checkout to an accessible folder. Do not run a single downloaded script or launch directly inside the ZIP. Retain the exact missing path if the error continues. |
 | First launch rejects settings | `rehearsal.local.json`: real tenant/subscription GUIDs, different new group names, region identifier and current public IPv4 `/32` | Correct the settings before any deployment. The example's zero GUIDs and IP placeholder are intentionally invalid. |
 | Az module or protected-parameter error | Installed Az.Accounts/Resources/Network/Compute versions in the PowerShell edition used by the launcher | Complete Module 0 tool preparation; rerun the safe preflight check. |
 | Host size rejected | Exact `VMSize`, region, reported CPU/RAM/capabilities and family/regional quota | Select a size meeting [Module 0](https://github.com/j33pguy/azure-migrate-workshop/wiki/Module-0-Setup), including documented nested virtualization support. A size visible in Azure is not necessarily eligible for this subscription or large enough for the lab. If the error says only “Unsupported nested Hyper-V host size,” use the current complete checkout; that message came from a fixed two-size restriction. |
@@ -76,4 +79,4 @@ Keep the run's `state.json` and `report.html`, a sanitized first error, relevant
 
 ---
 
-[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/73f2bcf8384e7010b19492795e1847175ef38845/docs/Troubleshooting.md) · Source revision `73f2bcf`
+[Workshop home](https://github.com/j33pguy/azure-migrate-workshop/wiki) · [Versioned source](https://github.com/j33pguy/azure-migrate-workshop/blob/7bea641992cca712e59c69c1f3754025795e5eeb/docs/Troubleshooting.md) · Source revision `7bea641`
